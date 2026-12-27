@@ -12,7 +12,7 @@ export const FELLOW_REFLECTIONS = [
       {
         slug: 'kalani-bandara',
         name: 'Kalani Bandara',
-        role: 'Psychologist',
+        role: 'Mental Health Advocate',
         quote: 'It has been a truly wonderful experience being part of the IFDC team through the Steering Committee. I am sincerely grateful for the opportunity to contribute to meaningful initiatives focused on child protection and digital safety. Being part of such a passionate team and learning alongside professionals with valuable experience in these areas has been a rewarding experience for me. It has given me the opportunity to learn, grow, and develop a deeper understanding of the importance of creating safer environments for children.'
       },
       {

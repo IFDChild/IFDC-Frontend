@@ -143,7 +143,7 @@ export default function ChildSafetyAdvocates() {
         {STEERING_COMMITTEE.filter((leader) => leader.team?.length).map((leader) => (
           <React.Fragment key={leader.name}>
             <div className="h-10" aria-hidden="true" />
-            {group(`${leader.role} team`, leader.team)}
+            {group(`${leader.role.replace(/^Head of /, "")} team`, leader.team)}
           </React.Fragment>
         ))}
       </div>
