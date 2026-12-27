@@ -43,7 +43,7 @@ export default function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
           <img
-            alt="IDFC Logo"
+            alt="IFDC Logo"
             className="h-10 md:h-12 w-auto object-contain"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJXAGLtAMhUVZwy1Z_R-gPE49T4JAE1SS3b-fl4LWX0xDfQF4Vf5ZJwXpn9OskHSN8KspREcshezwdyk1sstvxpUMcy2g6U9UVT9OuWfRMjJChJtaM341jF-NXLXlUZb4NLOpJj8eNu2uXaqxJkQ_msr_wrwnVMEcSfamGAzIkggQBWhv6fSEuHw2dpRfG2g08UEGU1__Q4R0r8lMrOHLWfxiYvt14q8R_p1HNsfq0LGnYib3mJMuFlpashx5u8nzvBA"
           />

@@ -6,7 +6,7 @@
 
 import { writeFile } from 'node:fs/promises';
 
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://ifdc-frontend.vercel.app').replace(/\/+$/, '');
+const SITE_URL = (process.env.VITE_SITE_URL || 'https://www.ifdchild.org').replace(/\/+$/, '');
 const API_URL = (process.env.VITE_API_URL || 'https://ifdc-backend-production.up.railway.app').replace(/\/+$/, '');
 
 const PAGES = [

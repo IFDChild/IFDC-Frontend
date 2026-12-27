@@ -2,9 +2,9 @@ import defaultShareImage from '../assets/images/hero/hero-classroom-computers.jp
 
 /**
  * The site address comes from VITE_SITE_URL so canonical links point at the
- * real domain once one is connected; it falls back to the Vercel address.
+ * real domain; it falls back to https://www.ifdchild.org.
  */
-export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://ifdc-frontend.vercel.app').replace(/\/+$/, '');
+export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://www.ifdchild.org').replace(/\/+$/, '');
 export const SITE_NAME = 'IFDC — International Foundation for Digital Child';
 export const DEFAULT_SHARE_IMAGE = defaultShareImage;
 

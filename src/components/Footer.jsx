@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Logo from '../assets/images/IDFC Logo.png'
+import Logo from '../assets/images/IFDC Logo.png'
 import WeProtectLogo from '../assets/images/weprotect-global-alliance.svg'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
@@ -150,7 +150,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="py-6 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="font-caption text-caption text-white/50 text-center md:text-left">
-            © 2026 International Digital Foundation for Children (IFDC). All rights reserved.
+            © 2026 International Foundation for Digital Child (IFDC). All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
             <Link className="font-caption text-caption text-white/50 hover:text-safety-yellow transition-colors" to="/policies">Privacy Policy</Link>

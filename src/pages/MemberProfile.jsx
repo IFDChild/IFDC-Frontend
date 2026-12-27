@@ -169,7 +169,7 @@ Join Us
 <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
 
 <div className="space-y-6">
-<img alt="IDFC Logo" className="h-12 w-auto object-contain brightness-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGbHU2Lrf041JntGcRYpZYFkco4D7zK5Y5fHv5uf-0wWDqbcYnsL9Vu7R6TKDtuNmqdnzQCSCKahmB7L2aSpc0D-RXhRpvRfBZiPMbiVO4Vtgq9xCb-IDDRhCxmCAzNHR1GsVdbTIqNcflToy3FdEf19EG75m0LOyCMHmeCWeDoCfP7S_FddGK-dZoL76l9z3URQ9JSuT7htk7421K-6a57bTa0oivgTI72MS3krehk2SWrNssoqYUyOVAxbJpsuBcJg"/>
+<img alt="IFDC Logo" className="h-12 w-auto object-contain brightness-0 opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGbHU2Lrf041JntGcRYpZYFkco4D7zK5Y5fHv5uf-0wWDqbcYnsL9Vu7R6TKDtuNmqdnzQCSCKahmB7L2aSpc0D-RXhRpvRfBZiPMbiVO4Vtgq9xCb-IDDRhCxmCAzNHR1GsVdbTIqNcflToy3FdEf19EG75m0LOyCMHmeCWeDoCfP7S_FddGK-dZoL76l9z3URQ9JSuT7htk7421K-6a57bTa0oivgTI72MS3krehk2SWrNssoqYUyOVAxbJpsuBcJg"/>
 <p className="text-on-surface-variant font-body-md">Protecting and empowering children in the digital landscape through education, advocacy, and innovation.</p>
 <div className="flex gap-4">
 <Link className="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:bg-primary hover:text-white transition-all" to="#">
@@ -193,7 +193,7 @@ Join Us
 <ul className="space-y-4">
 <li className="flex items-start gap-3">
 <span className="material-symbols-outlined text-primary">mail</span>
-<span className="text-on-surface-variant">info@idfc.org</span>
+<span className="text-on-surface-variant">info@ifdchild.org</span>
 </li>
 <li className="flex items-start gap-3">
 <span className="material-symbols-outlined text-primary">call</span>

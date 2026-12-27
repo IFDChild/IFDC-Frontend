@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import Logo from '../assets/images/IDFC Logo.png';
+import Logo from '../assets/images/IFDC Logo.png';
 
 const MAIN_LINKS = [
   { to: '/', label: 'Home' },
@@ -55,7 +55,7 @@ export default function Navbar() {
         <div className="flex items-center gap-4">
           <Link to="/">
             <img
-              alt="IDFC Logo"
+              alt="IFDC Logo"
               className="h-10 md:h-12 w-auto object-contain"
               src={Logo}
             />

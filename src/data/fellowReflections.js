@@ -18,7 +18,7 @@ export const FELLOW_REFLECTIONS = [
       {
         slug: 'soorthi-mohan',
         name: 'Soorthi Mohan',
-        role: 'Psychologist',
+        role: 'Lecturer, Researcher – Psychology',
         quote: 'When I first joined IFDC, I was a bit nervous about stepping into a leadership role and managing a diverse team of talented professionals from various backgrounds. However, working alongside my team has shown me how much fun collaboration can be. Furthermore, working at IFDC was more than just volunteer work, since it has significantly boosted my confidence and helped me connect with like-minded individuals. IFDC has also expanded my knowledge and sense of responsibility towards the use of digital [spaces]. On a personal level, IFDC has given me the chance to dive into digital designing, organize workshops, and develop new skills. Additionally, IFDC made sure to make me interested in learning more about cyber and child advocacy. I am truly grateful to be part of this organization and look forward to the future – working on more meaningful projects, building valuable networks, and making a real difference in protecting children in the digital world through IFDC.'
       },
       {
